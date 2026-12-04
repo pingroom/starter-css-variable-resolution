@@ -1,0 +1,164 @@
+{
+  "snapshotId": "checkout-theme-v1",
+  "title": "Checkout theme tokens",
+  "context": "Theme owner: identify the retained deployment.",
+  "environments": [
+    {
+      "id": "day",
+      "label": "Day",
+      "reference": "Design export D-17",
+      "declarations": [
+        {
+          "name": "--base",
+          "value": [
+            {
+              "type": "token",
+              "value": "#0f766e"
+            }
+          ]
+        },
+        {
+          "name": "--accent",
+          "value": [
+            {
+              "type": "var",
+              "name": "--base",
+              "fallback": null
+            }
+          ]
+        },
+        {
+          "name": "--empty",
+          "value": []
+        },
+        {
+          "name": "--unused",
+          "value": [
+            {
+              "type": "var",
+              "name": "--absent",
+              "fallback": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "night",
+      "label": "Night",
+      "reference": "Design export N-22",
+      "declarations": [
+        {
+          "name": "--a",
+          "value": [
+            {
+              "type": "var",
+              "name": "--b",
+              "fallback": null
+            }
+          ]
+        },
+        {
+          "name": "--b",
+          "value": [
+            {
+              "type": "var",
+              "name": "--a",
+              "fallback": null
+            }
+          ]
+        },
+        {
+          "name": "--accent",
+          "value": [
+            {
+              "type": "var",
+              "name": "--a",
+              "fallback": [
+                "#a78bfa"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "--empty",
+          "value": []
+        }
+      ]
+    },
+    {
+      "id": "broken",
+      "label": "Incomplete export",
+      "reference": "Design export X-03",
+      "declarations": [
+        {
+          "name": "--accent",
+          "value": [
+            {
+              "type": "var",
+              "name": "--missing",
+              "fallback": null
+            }
+          ]
+        },
+        {
+          "name": "--empty",
+          "value": []
+        }
+      ]
+    }
+  ],
+  "consumers": [
+    {
+      "id": "badge",
+      "label": "Badge background token sequence",
+      "value": [
+        {
+          "type": "var",
+          "name": "--accent",
+          "fallback": null
+        }
+      ]
+    },
+    {
+      "id": "outline",
+      "label": "Outline token sequence",
+      "value": [
+        {
+          "type": "token",
+          "value": "1px"
+        },
+        {
+          "type": "token",
+          "value": " "
+        },
+        {
+          "type": "token",
+          "value": "solid"
+        },
+        {
+          "type": "token",
+          "value": " "
+        },
+        {
+          "type": "var",
+          "name": "--accent",
+          "fallback": null
+        }
+      ]
+    },
+    {
+      "id": "optional",
+      "label": "Optional retained empty value",
+      "value": [
+        {
+          "type": "var",
+          "name": "--empty",
+          "fallback": [
+            "unexpected"
+          ]
+        }
+      ]
+    }
+  ]
+}
